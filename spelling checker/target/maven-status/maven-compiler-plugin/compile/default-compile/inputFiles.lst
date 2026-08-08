@@ -1,0 +1,13 @@
+C:\cursor\spelling checker\spelling checker\src\main\java\com\ailegalchecker\AiLegalCheckerApplication.java
+C:\cursor\spelling checker\spelling checker\src\main\java\com\ailegalchecker\controller\UploadController.java
+C:\cursor\spelling checker\spelling checker\src\main\java\com\ailegalchecker\model\AnalysisResponse.java
+C:\cursor\spelling checker\spelling checker\src\main\java\com\ailegalchecker\model\AnalyzeRequest.java
+C:\cursor\spelling checker\spelling checker\src\main\java\com\ailegalchecker\model\DocumentAnalysisResponse.java
+C:\cursor\spelling checker\spelling checker\src\main\java\com\ailegalchecker\model\LegalResult.java
+C:\cursor\spelling checker\spelling checker\src\main\java\com\ailegalchecker\model\LegalViolation.java
+C:\cursor\spelling checker\spelling checker\src\main\java\com\ailegalchecker\model\SpellingError.java
+C:\cursor\spelling checker\spelling checker\src\main\java\com\ailegalchecker\model\Violation.java
+C:\cursor\spelling checker\spelling checker\src\main\java\com\ailegalchecker\service\AIService.java
+C:\cursor\spelling checker\spelling checker\src\main\java\com\ailegalchecker\service\AiSpellingRefinerService.java
+C:\cursor\spelling checker\spelling checker\src\main\java\com\ailegalchecker\service\OCRService.java
+C:\cursor\spelling checker\spelling checker\src\main\java\com\ailegalchecker\service\SpellCheckService.java

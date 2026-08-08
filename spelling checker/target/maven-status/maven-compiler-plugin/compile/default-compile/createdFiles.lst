@@ -1,0 +1,14 @@
+com\ailegalchecker\model\SpellingError.class
+com\ailegalchecker\model\Violation.class
+com\ailegalchecker\service\AiSpellingRefinerService.class
+com\ailegalchecker\model\AnalysisResponse.class
+com\ailegalchecker\service\AiSpellingRefinerService$RefinementResult.class
+com\ailegalchecker\model\DocumentAnalysisResponse.class
+com\ailegalchecker\service\SpellCheckService.class
+com\ailegalchecker\service\OCRService.class
+com\ailegalchecker\AiLegalCheckerApplication.class
+com\ailegalchecker\model\AnalyzeRequest.class
+com\ailegalchecker\controller\UploadController.class
+com\ailegalchecker\model\LegalResult.class
+com\ailegalchecker\model\LegalViolation.class
+com\ailegalchecker\service\AIService.class
